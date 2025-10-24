@@ -1,0 +1,508 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Kịch bản PCTT - Sạt lở đất | Xã Trà Leng</title>
+
+  <!-- Font Awesome (icons) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <style>
+    :root{
+      --bg:#f4f7fa; --card:#ffffff; --muted:#6b7280; --accent:#0b6b63;
+      --accent-2:#0f4c81; --danger:#b91c1c; --info:#0ea5a4; --soft:#eef6f5;
+      font-family: "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      color:#0b1220;
+    }
+    *{box-sizing:border-box}
+    body{margin:0; padding:26px; background:linear-gradient(180deg,var(--bg),#eef3f8); line-height:1.45;}
+    .wrap{max-width:1200px; margin:0 auto;}
+    header{display:flex; gap:16px; align-items:flex-start; margin-bottom:18px;}
+    .brand{flex:1; background:var(--card); padding:18px; border-radius:10px; border:1px solid #e6eef2; box-shadow:0 6px 18px rgba(5,10,20,0.04)}
+    .meta{flex:1; text-align:right; background:linear-gradient(180deg,#fff,#fbfeff); padding:18px; border-radius:10px; border:1px solid #e6eef2}
+    h1{margin:0; font-size:18px; color:var(--accent-2)}
+    .subtitle{margin-top:8px; font-size:13px; color:var(--muted)}
+    .card{background:var(--card); padding:16px; border-radius:10px; margin-bottom:14px; border:1px solid #e8eef2}
+    h2{font-size:16px; margin:0 0 10px 0; color:var(--accent)}
+    h3{font-size:14px; margin:10px 0; color:var(--accent-2)}
+    .row{display:grid; grid-template-columns: 1fr 360px; gap:12px;}
+    .full{grid-column:1/-1}
+    .badge{display:inline-flex; gap:8px; align-items:center; padding:6px 10px; border-radius:999px; background:var(--soft); color:var(--accent); font-weight:700; font-size:13px; border:1px solid rgba(10,80,70,0.06)}
+    table{width:100%; border-collapse:collapse; font-size:14px; margin-top:10px;}
+    th, td{padding:8px 10px; border:1px solid #e7eef2; text-align:left; vertical-align:top}
+    th{background:#f3faf9; color:var(--accent-2); font-weight:700}
+    .contact{display:flex; gap:8px; align-items:center; padding:8px; border-radius:8px; background:#fbfffe; border:1px solid #e6f4f2; margin-bottom:8px;}
+    .contact i{color:var(--info); width:26px; font-size:18px}
+    .small{font-size:13px; color:var(--muted)}
+    ul{margin:8px 0 12px 18px}
+    .tools{display:flex; gap:8px; flex-wrap:wrap}
+    .pill{padding:8px 10px; background:#fff; border-radius:8px; border:1px solid #e6eef2; font-size:13px; display:inline-flex; gap:8px; align-items:center}
+    .danger{color:var(--danger); font-weight:700}
+    .collapsible{background:transparent; border:0; padding:6px 8px; font-size:14px; color:var(--accent); display:flex; align-items:center; gap:8px; cursor:pointer}
+    details{border-radius:8px; padding:10px; margin-top:8px}
+    details summary{list-style:none; cursor:pointer; display:flex; gap:8px; align-items:center; font-weight:700; color:var(--accent-2)}
+    .sidebar .card{padding:12px}
+    .stat{display:flex; gap:10px; align-items:center; margin-bottom:8px}
+    .stat .num{font-weight:800; color:var(--accent-2); font-size:18px}
+    .icon-circle{width:38px; height:38px; display:inline-grid; place-items:center; border-radius:50%; background:#e8faf8; color:var(--info); font-size:16px; border:1px solid #cfeeea}
+    @media (max-width:980px){ .row{grid-template-columns:1fr} header{flex-direction:column} .meta{text-align:left} }
+
+    /* Phần II trực quan */
+    .ii-section{background:#ffffff;border:1px solid #e6eef2;border-radius:12px;padding:18px;margin-bottom:14px;box-shadow:0 6px 18px rgba(6,12,20,0.04)}
+    .ii-header{display:flex;align-items:center;gap:12px;margin-bottom:10px}
+    .ii-header .icon{width:46px;height:46px;border-radius:10px;display:grid;place-items:center;background:linear-gradient(180deg,#f0faf9,#e6f7f4);color:#0ea5a4;font-size:20px;border:1px solid #cfeee7}
+    .ii-title{font-size:16px;color:#0b6b63;font-weight:800}
+    .alert{display:flex;gap:10px;align-items:flex-start;padding:10px;border-radius:10px;background:linear-gradient(90deg,#fff7f7,#fff);border:1px solid #ffe4e6;color:#7f1d1d;margin-bottom:12px}
+    .alert i{font-size:18px;color:#b91c1c}
+    .risk-row{display:grid;grid-template-columns:1fr 280px;gap:12px;align-items:start}
+    .summary-card{padding:12px;border-radius:10px;background:#f7fffe;border:1px solid #e1f5f2}
+    .summary-card h4{margin:0 0 6px 0;color:#0b6b63}
+    .summary-list{display:flex;flex-direction:column;gap:8px;margin-top:8px}
+    .risk-badge{display:inline-flex;gap:8px;align-items:center;padding:6px 8px;border-radius:999px;font-weight:700;font-size:13px}
+    .risk-high{background:#fff1f2;color:#9b1c1c;border:1px solid #ffd6d9}
+    .risk-med{background:#fffbea;color:#7b5f00;border:1px solid #fff3bf}
+    .risk-low{background:#f0fdf4;color:#14532d;border:1px solid #bbf7d0}
+    .village-list{margin-top:12px}
+    details.village{border-radius:8px;padding:8px;border:1px solid #eef5f4;background:#fbfffe;margin-bottom:8px}
+    details.village summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:6px 8px;font-weight:700;color:#074c45}
+    .village-meta{display:flex;gap:8px;align-items:center}
+    .village-meta .dot{width:12px;height:12px;border-radius:50%}
+    .dot-high{background:#f97316}
+    .dot-med{background:#f59e0b}
+    .dot-low{background:#10b981}
+    .village-content{padding:8px 6px 6px 6px;color:#1f2937;font-size:14px}
+    .places-table{width:100%;border-collapse:collapse;margin-top:8px}
+    .places-table th,.places-table td{padding:8px;border:1px solid #eef6f5;text-align:left}
+    .places-table th{background:#f3fbfa;color:#075a4f}
+    .place-icon{width:26px;text-align:center;color:#0ea5a4}
+    @media (max-width:880px){ .risk-row{grid-template-columns:1fr} .summary-card{order:2} }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand card">
+        <div style="display:flex;align-items:center;gap:12px">
+          <div class="icon-circle"><i class="fas fa-shield-alt"></i></div>
+          <div>
+            <h1>UBND XÃ TRÀ LENG — BAN CHỈ HUY PCTT &amp; PTDS</h1>
+            <div class="subtitle">Kịch bản phòng chống sạt lở đất, di dời dân</div>
+            <div class="small" style="margin-top:6px">Do ảnh hưởng bão số 12, mưa lớn</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Đã loại bỏ khối "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM" và ngày -->
+      <div class="meta card" style="display:flex;align-items:center;justify-content:center">
+        <div style="font-weight:700; color:var(--accent-2)">Kịch bản PCTT — Xã Trà Leng</div>
+      </div>
+    </header>
+
+    <div class="row">
+      <main>
+        <section class="card full">
+          <h2><i class="fas fa-bullseye"></i> I. MỤC TIÊU, PHẠM VI, THỜI GIAN</h2>
+          <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:10px">
+            <div class="pill"><i class="fas fa-bullseye" style="color:var(--accent)"></i><strong>Mục tiêu:</strong> Đảm bảo an toàn tuyệt đối tính mạng và tài sản; giảm thiểu thiệt hại do sạt lở.</div>
+            <div class="pill"><i class="fas fa-globe-asia" style="color:#0f4c81"></i><strong>Phạm vi:</strong> Toàn bộ địa bàn xã Trà Leng.</div>
+            <div class="pill"><i class="fas fa-clock" style="color:#f59e0b"></i><strong>Thời gian:</strong> Kích hoạt khi có cảnh báo sạt lở/nguy cơ.</div>
+          </div>
+        </section>
+
+        <!-- PHẦN II: TÌNH HUỐNG & ĐIỂM NGUY CƠ (TRỰC QUAN) -->
+        <section class="ii-section" id="tinh-huong-diem-nguy-co">
+          <div class="ii-header">
+            <div class="icon"><i class="fas fa-exclamation-triangle"></i></div>
+            <div>
+              <div class="ii-title">II. TÌNH HUỐNG &amp; ĐIỂM NGUY CƠ</div>
+              <div class="small" style="color:#475569;margin-top:6px">Mô tả chi tiết các dấu hiệu sạt lở, mức độ rủi ro và nơi di dời tương ứng — dễ đọc, dễ điều hành</div>
+            </div>
+          </div>
+
+          <div class="alert">
+            <i class="fas fa-triangle-exclamation"></i>
+            <div>
+              <div style="font-weight:800">Tình huống khẩn cấp</div>
+              <div style="margin-top:6px;color:#334155">Mưa lớn kéo dài đã xuất hiện các dấu hiệu: nứt tường, cây/cột điện nghiêng, vết nứt nền, nước ngầm chảy bất thường. Kích hoạt kịch bản khi phát hiện 1 trong các dấu hiệu nêu trên.</div>
+            </div>
+          </div>
+
+          <div class="risk-row">
+            <!-- Left: danh sách chi tiết theo thôn (accordion) -->
+            <div>
+              <div style="display:flex;gap:8px;align-items:center">
+                <div class="risk-badge risk-high"><i class="fas fa-fire"></i> Rủi ro cao</div>
+                <div class="risk-badge risk-med"><i class="fas fa-water"></i> Rủi ro vừa</div>
+                <div class="risk-badge risk-low"><i class="fas fa-leaf"></i> Rủi ro thấp</div>
+              </div>
+
+              <div class="village-list">
+                <!-- Thôn 1 -->
+                <details class="village" open>
+                  <summary>
+                    <div class="village-meta">
+                      <div style="display:flex;flex-direction:column">
+                        <span>Thôn 1</span>
+                        <small style="color:#64748b">KDC: ông Hà, ông Biên, ông Hùng, ông Mác, ông Anh, Tuấn A/B, ông Ngọc, ông Sỏ</small>
+                      </div>
+                      <div style="display:flex;gap:8px;align-items:center">
+                        <span class="dot dot-high" title="Rủi ro cao"></span>
+                        <small style="color:#0b6b63;font-weight:700">Di dời: Trường mẫu giáo &amp; cấp 1; UBND xã; Nhà văn hóa</small>
+                      </div>
+                    </div>
+                    <i class="fas fa-chevron-down" style="color:#94a3b8"></i>
+                  </summary>
+                  <div class="village-content">
+                    <div style="font-weight:700;color:#0b6b63;margin-bottom:6px">Dấu hiệu phát hiện</div>
+                    <ul style="margin:0 0 8px 18px;color:#334155">
+                      <li>Nứt tường nhà tại khu KDC làng ông Hà.</li>
+                      <li>Cột điện và một số cây có dấu hiệu nghiêng gần KDC làng ông Hùng.</li>
+                      <li>Nước ngầm chảy lên bất thường tại khu vực bờ suối gần làng ông Biên.</li>
+                    </ul>
+
+                    <div style="font-weight:700;color:#075a4f;margin-bottom:6px">Chi tiết di dời / điểm tập trung</div>
+                    <table class="places-table">
+                      <thead><tr><th style="width:40px"></th><th>Điểm nguy cơ</th><th>Nơi di dời an toàn</th></tr></thead>
+                      <tbody>
+                        <tr><td class="place-icon"><i class="fas fa-house-chimney"></i></td><td>KDC làng ông Hà</td><td>Trường mẫu giáo &amp; cấp 1 trong làng</td></tr>
+                        <tr><td class="place-icon"><i class="fas fa-house-user"></i></td><td>KDC làng ông Biên</td><td>Trường mẫu giáo và cấp 1 làng ông Hà</td></tr>
+                        <tr><td class="place-icon"><i class="fas fa-landmark"></i></td><td>KDC làng ông Hùng</td><td>UBND xã</td></tr>
+                      </tbody>
+                    </table>
+                  </div>
+                </details>
+
+                <!-- Thôn 2 -->
+                <details class="village">
+                  <summary>
+                    <div class="village-meta">
+                      <div style="display:flex;flex-direction:column">
+                        <span>Thôn 2</span>
+                        <small style="color:#64748b">KDC: ông Xuôi, ông Nghĩa, ông Deo, ông Hành, ông Súp, ông Thái</small>
+                      </div>
+                      <div style="display:flex;gap:8px;align-items:center">
+                        <span class="dot dot-med" title="Rủi ro vừa"></span>
+                        <small style="color:#0b6b63;font-weight:700">Di dời: Trường mẫu giáo &amp; cấp 1</small>
+                      </div>
+                    </div>
+                    <i class="fas fa-chevron-down" style="color:#94a3b8"></i>
+                  </summary>
+                  <div class="village-content">
+                    <div style="font-weight:700;color:#0b6b63;margin-bottom:4px">Dấu hiệu</div>
+                    <ul style="margin:0 0 8px 18px;color:#334155">
+                      <li>Vết nứt nhẹ trên nền đất; kênh mương dâng cao; đất ẩm bất thường.</li>
+                    </ul>
+                    <div style="font-weight:700;color:#075a4f;margin-bottom:6px">Nơi di dời</div>
+                    <table class="places-table">
+                      <tbody>
+                        <tr><td class="place-icon"><i class="fas fa-school"></i></td><td>KDC làng ông Xuôi</td><td>Trường mẫu giáo &amp; cấp 1 làng ông Xuôi</td></tr>
+                        <tr><td class="place-icon"><i class="fas fa-school"></i></td><td>KDC làng ông Nghĩa</td><td>Trường mẫu giáo &amp; cấp 1 làng ông Xuôi</td></tr>
+                      </tbody>
+                    </table>
+                  </div>
+                </details>
+
+                <!-- Thôn 3 -->
+                <details class="village">
+                  <summary>
+                    <div class="village-meta">
+                      <div style="display:flex;flex-direction:column">
+                        <span>Thôn 3</span>
+                        <small style="color:#64748b">Tổ ông Vương; làng ông Thương; làng ông Hương</small>
+                      </div>
+                      <div style="display:flex;gap:8px;align-items:center">
+                        <span class="dot dot-low" title="Rủi ro thấp"></span>
+                        <small style="color:#0b6b63;font-weight:700">Di dời: Nhà văn hóa thôn; nhà hộ dân KDC</small>
+                      </div>
+                    </div>
+                    <i class="fas fa-chevron-down" style="color:#94a3b8"></i>
+                  </summary>
+                  <div class="village-content">
+                    <ul style="margin:0 0 8px 18px;color:#334155"><li>Quan sát sạt lở khe suối nhỏ; một số vết nứt nhẹ ở nền đất.</li></ul>
+                    <table class="places-table">
+                      <tbody>
+                        <tr><td class="place-icon"><i class="fas fa-house"></i></td><td>Tổ ông Vương</td><td>Nhà dân trong KDC làng ông Dũng</td></tr>
+                        <tr><td class="place-icon"><i class="fas fa-landmark"></i></td><td>Làng ông Thương / Hương</td><td>Nhà văn hóa thôn</td></tr>
+                      </tbody>
+                    </table>
+                  </div>
+                </details>
+
+                <!-- Thôn 4 -->
+                <details class="village">
+                  <summary>
+                    <div class="village-meta">
+                      <div style="display:flex;flex-direction:column">
+                        <span>Thôn 4</span>
+                        <small style="color:#64748b">Làng ông Nhầy, ông Lục, Suối đôi</small>
+                      </div>
+                      <div style="display:flex;gap:8px;align-items:center">
+                        <span class="dot dot-med"></span>
+                        <small style="color:#0b6b63;font-weight:700">Di dời: Trường PTDTBT THCS Trà Leng 2; Nhà văn hóa</small>
+                      </div>
+                    </div>
+                    <i class="fas fa-chevron-down" style="color:#94a3b8"></i>
+                  </summary>
+                  <div class="village-content">
+                    <ul style="margin:0 0 8px 18px;color:#334155">
+                      <li>Xuất hiện vết nứt gần Suối đôi; các khe nước nhỏ dâng cao.</li>
+                    </ul>
+                    <table class="places-table">
+                      <tbody>
+                        <tr><td class="place-icon"><i class="fas fa-school"></i></td><td>KDC làng ông Nhầy</td><td>Trường PTDTBT THCS Trà Leng 2 &amp; Nhà văn hóa thôn 4</td></tr>
+                        <tr><td class="place-icon"><i class="fas fa-house"></i></td><td>KDC Suối đôi</td><td>Nhà ông Hồ Văn Lý; Hồ Văn Lên; Nguyễn Công Thành</td></tr>
+                      </tbody>
+                    </table>
+                  </div>
+                </details>
+
+                <!-- Thôn 5 -->
+                <details class="village">
+                  <summary>
+                    <div class="village-meta">
+                      <div style="display:flex;flex-direction:column">
+                        <span>Thôn 5</span>
+                        <small style="color:#64748b">Làng ông Tiêu, tổ ông Nẻ, Tăng, Tắk Lang</small>
+                      </div>
+                      <div style="display:flex;gap:8px;align-items:center">
+                        <span class="dot dot-med"></span>
+                        <small style="color:#0b6b63;font-weight:700">Di dời: KDC Bằng La; Nhà văn hóa; Điểm Trường KDC Đèn Pin</small>
+                      </div>
+                    </div>
+                    <i class="fas fa-chevron-down" style="color:#94a3b8"></i>
+                  </summary>
+                  <div class="village-content">
+                    <ul style="margin:0 0 8px 18px;color:#334155">
+                      <li>Các hộ gần trạm y tế và phía sau trụ sở Công an xã cũ có nền đất ẩm và rạn nứt.</li>
+                    </ul>
+                    <table class="places-table">
+                      <tbody>
+                        <tr><td class="place-icon"><i class="fas fa-house"></i></td><td>KDC làng ông Tiêu</td><td>KDC Bằng La &amp; Nhà văn hóa Bằng La</td></tr>
+                        <tr><td class="place-icon"><i class="fas fa-school"></i></td><td>Tổ ông Nẻ</td><td>Điểm Trường KDC Đèn Pin</td></tr>
+                      </tbody>
+                    </table>
+                  </div>
+                </details>
+
+                <!-- Thôn 6 -->
+                <details class="village">
+                  <summary>
+                    <div class="village-meta">
+                      <div style="display:flex;flex-direction:column">
+                        <span>Thôn 6</span>
+                        <small style="color:#64748b">Làng ông Tuấn, ông Tiến, ông Hành, ông Bình</small>
+                      </div>
+                      <div style="display:flex;gap:8px;align-items:center">
+                        <span class="dot dot-low"></span>
+                        <small style="color:#0b6b63;font-weight:700">Di dời: Trường mẫu giáo &amp; cấp 1; một số hộ giữ nguyên tại chỗ</small>
+                      </div>
+                    </div>
+                    <i class="fas fa-chevron-down" style="color:#94a3b8"></i>
+                  </summary>
+                  <div class="village-content">
+                    <ul style="margin:0 0 8px 18px;color:#334155">
+                      <li>Vết nứt nhỏ; một vài vị trí cần theo dõi chặt.</li>
+                    </ul>
+                    <table class="places-table">
+                      <tbody>
+                        <tr><td class="place-icon"><i class="fas fa-school"></i></td><td>KDC làng ông Tuấn</td><td>Trường mẫu giáo &amp; cấp 1 làng ông Tuấn</td></tr>
+                        <tr><td class="place-icon"><i class="fas fa-house"></i></td><td>KDC làng ông Hành</td><td>Ở tại chỗ (nếu an toàn)</td></tr>
+                      </tbody>
+                    </table>
+                  </div>
+                </details>
+
+                <!-- Thôn 7 -->
+                <details class="village">
+                  <summary>
+                    <div class="village-meta">
+                      <div style="display:flex;flex-direction:column">
+                        <span>Thôn 7</span>
+                        <small style="color:#64748b">Làng ông Thái, ông Vanh</small>
+                      </div>
+                      <div style="display:flex;gap:8px;align-items:center">
+                        <span class="dot dot-med"></span>
+                        <small style="color:#0b6b63;font-weight:700">Di dời: Hộ dân khu vực nhà anh Quý; Trường mẫu giáo</small>
+                      </div>
+                    </div>
+                    <i class="fas fa-chevron-down" style="color:#94a3b8"></i>
+                  </summary>
+                  <div class="village-content">
+                    <ul style="margin:0 0 8px 18px;color:#334155">
+                      <li>Một số khu vực sát taluy dương có khả năng trượt, cần rào chắn khẩn cấp.</li>
+                    </ul>
+                    <table class="places-table">
+                      <tbody>
+                        <tr><td class="place-icon"><i class="fas fa-house"></i></td><td>KDC làng ông Thái</td><td>Di dời đến các hộ dân khu vực nhà anh Quý</td></tr>
+                        <tr><td class="place-icon"><i class="fas fa-school"></i></td><td>KDC làng ông Vanh</td><td>Trường mẫu giáo &amp; cấp 1 trong làng ông Vanh</td></tr>
+                      </tbody>
+                    </table>
+                  </div>
+                </details>
+              </div>
+            </div>
+
+            <!-- Right: tóm tắt nhanh + hành động -->
+            <aside class="summary-card" aria-label="Tóm tắt tình huống">
+              <h4><i class="fas fa-info-circle"></i> TÓM TẮT NHANH</h4>
+              <div class="summary-list">
+                <div><strong>Phát hiện chính:</strong> Nứt tường; cây/cột nghiêng; vết nứt nền; nước ngầm bất thường.</div>
+                <div><strong>Mức độ cảnh báo:</strong> <span class="risk-badge risk-high">Cao</span> <span class="risk-badge risk-med">Vừa</span> <span class="risk-badge risk-low">Thấp</span></div>
+                <div><strong>Hành động nhanh:</strong> Phát lệnh di dời, đóng vùng nguy hiểm, thông báo xe/vật tư.</div>
+                <div style="margin-top:6px"><strong>Liên hệ điều phối:</strong><br><i class="fas fa-phone"></i> Châu Minh Nghĩa — 0986.100.060</div>
+              </div>
+
+              <div style="margin-top:12px">
+                <div style="margin-top:8px;font-size:13px;color:#475569">Mẫu tin nhắn (thông tin tham khảo): "KHẨN: Di dời khu KDC X, tập trung tại Y. Liên hệ BC PCTT: 0986.100.060."</div>
+              </div>
+            </aside>
+          </div>
+        </section>
+        <!-- KẾT THÚC PHẦN II -->
+
+        <section class="card">
+          <h2><i class="fas fa-user-shield"></i> III. CHỈ ĐẠO, LỰC LƯỢNG, PHƯƠNG TIỆN</h2>
+
+          <h3><i class="fas fa-users"></i> Văn phòng Thường trực BCH</h3>
+          <div class="small">
+            <div class="contact"><i class="fas fa-phone"></i><div><strong>Đ/c Châu Minh Nghĩa</strong><br>Trưởng Ban — 0986.100.060</div></div>
+            <div class="contact"><i class="fas fa-phone"></i><div><strong>Đ/c Trịnh Minh Quý</strong><br>Phó trưởng Ban — 0981.167.663</div></div>
+            <div class="contact"><i class="fas fa-phone"></i><div><strong>Đ/c Hồ Văn Quảng</strong><br>Thành viên VPTT BCH — 0374.445.598</div></div>
+          </div>
+
+          <h3><i class="fas fa-hands-helping"></i> Lực lượng tham gia</h3>
+          <ul class="small">
+            <li>Công an xã, Quân sự xã, Dân quân tự vệ, An ninh thôn; thôn trưởng; nhân dân; doanh nghiệp địa phương.</li>
+            <li>Đội xung kích PCTT xã/thôn; lực lượng y tế thôn bản; hiệu trưởng các trường; tình nguyện viên (nếu có).</li>
+            <li>Lực lượng ứng cứu hiện trường: BCH PCTT, TKCN &amp; PTDS xã, lực lượng xung kích, dân quân, ANTT và người dân.</li>
+          </ul>
+
+          <h3><i class="fas fa-truck-monster"></i> Phương tiện &amp; vật tư chính</h3>
+          <table>
+            <thead><tr><th>Nguồn</th><th>Trang thiết bị</th></tr></thead>
+            <tbody>
+              <tr><td>Văn phòng BCH</td><td>Cuốc 30; xẻng 25; xà beng 30; rựa 30; áo mưa 80; áo phao 100; ủng 80; máy phát điện 1; đèn pin 50</td></tr>
+              <tr><td>Quân sự xã</td><td>Cưa lốc 1; phao tròn 15; áo phao 10; xà beng/cuốc/xẻng 20; biển báo 30</td></tr>
+              <tr><td>Công an xã</td><td>Máy phát điện 2; xe bán tải 1; xe chuyên dụng 1; xe máy chuyên dụng 4; áo phao 10</td></tr>
+              <tr><td>Huy động doanh nghiệp</td><td>Xuồng ba lá 4; xe đào bánh lốp; xe tải thùng; máy xúc</td></tr>
+            </tbody>
+          </table>
+
+          <h3><i class="fas fa-people-roof"></i> Doanh nghiệp &amp; cửa hàng cung ứng</h3>
+          <table>
+            <thead><tr><th>Thôn</th><th>Hộ / cửa hàng (tóm tắt)</th><th>Dự kiến lương thực</th></tr></thead>
+            <tbody>
+              <tr><td>Thôn 1</td><td>10 cửa hàng (Hùng, Sen, Lan...)</td><td>500 kg gạo; 50 thùng mì</td></tr>
+              <tr><td>Thôn 2</td><td>3 cửa hàng</td><td>500 kg gạo; 100 thùng mì</td></tr>
+              <tr><td>Thôn 3</td><td>3 cửa hàng tạp hóa</td><td>100 kg gạo; 50 thùng mì</td></tr>
+              <tr><td>Thôn 4</td><td>7 cửa hàng</td><td>200 kg gạo; 100 thùng mì</td></tr>
+              <tr><td>Thôn 5</td><td>10 cửa hàng</td><td>300 kg gạo; 100 thùng mì</td></tr>
+              <tr><td>Thôn 6</td><td>1 cửa hàng</td><td>100 kg gạo; 100 thùng mì</td></tr>
+              <tr><td>Thôn 7</td><td>1 cửa hàng nhỏ</td><td>cần tiếp tế từ thôn khác</td></tr>
+            </tbody>
+          </table>
+
+          <div style="margin-top:10px" class="small">
+            <strong>Liên hệ huy động phương tiện (tóm tắt):</strong>
+            <div class="contact"><i class="fas fa-phone"></i><div><strong>Lê Nguyên Cường</strong><br>Xuồng — 0876.370.543</div></div>
+            <div class="contact"><i class="fas fa-phone"></i><div><strong>Nguyễn Tiến Cường</strong><br>Xuồng — 0973.096.141</div></div>
+            <div class="contact"><i class="fas fa-phone"></i><div><strong>An Sơn (Phúc Khang)</strong><br>Xe đào — 0982.194.199</div></div>
+            <div class="small" style="margin-top:6px">Tel tổng hợp: 0357.422.546 • 0393.104.457 • 0354.693.073 • 0852.584.270</div>
+          </div>
+        </section>
+
+        <section class="card">
+          <h2><i class="fas fa-tasks"></i> IV. QUY TRÌNH THỰC HIỆN THEO THÔN</h2>
+
+          <details open>
+            <summary><i class="fas fa-village"></i> Thôn 1 — Chỉ huy &amp; Phương án</summary>
+            <div style="margin-top:10px">
+              <div class="small"><strong>Trực chỉ huy:</strong> Đ/c Châu Minh Nghĩa (Chỉ huy trưởng) — 0986.100.060; Đ/c Võ Việt Hương (Chỉ huy phó) — 0981.960.761</div>
+              <div class="small" style="margin-top:6px"><strong>Tổ xung kích:</strong> 10 thành viên (Đội trưởng: Hồ Văn Hiền — 0357.681.698)</div>
+              <p class="small" style="margin-top:8px">Phương án: Trực chỉ huy phát lệnh qua điện thoại/Zalo; tập trung tại sân UBND xã; xuất phát; lực lượng tại chỗ nắm bắt thông tin, chờ chỉ huy; khi đến hiện trường phân nhiệm vụ: di dời, bảo đảm ANTT, cứu hộ.</p>
+            </div>
+          </details>
+
+          <details>
+            <summary><i class="fas fa-village"></i> Thôn 2 — Chỉ huy &amp; Phương án</summary>
+            <div style="margin-top:10px" class="small">
+              <div><strong>Trực chỉ huy:</strong> Đ/c Châu Minh Nghĩa — 0986.100.060; Đ/c Hồ Văn Linh — 0363.610.727</div>
+              <div style="margin-top:6px"><strong>Tổ xung kích:</strong> 10 thành viên (Đội trưởng Nguyễn Thanh Hùng — 0359.163.528)</div>
+              <p style="margin-top:8px">Phương án giống thôn 1: thông báo, tập trung, di dời, bảo đảm an ninh và cứu hộ cứu nạn.</p>
+            </div>
+          </details>
+
+          <details>
+            <summary><i class="fas fa-village"></i> Thôn 3 — Thôn 4 — Thôn 5 — Thôn 6 — Thôn 7 (tóm tắt)</summary>
+            <div style="margin-top:10px" class="small">
+              <ul>
+                <li>Thôn 3: Trực chỉ huy: Đ/c Hồ Văn Liên — 0335.510.457; Tổ xung kích 10 thành viên.</li>
+                <li>Thôn 4: Trực chỉ huy: Đ/c Hồ Văn Vân — 0368.924.404; Tổ xung kích 10 thành viên.</li>
+                <li>Thôn 5: Trực chỉ huy: Đ/c Lê Văn Thâm — 0985.628.734; Tổ xung kích 9 thành viên.</li>
+                <li>Thôn 6: Trực chỉ huy: Đ/c Phạm Đức Văn — 0983.444.845; Tổ xung kích 10 thành viên.</li>
+                <li>Thôn 7: Trực chỉ huy: Đ/c Nguyễn Hải Đồng — 0983.691.391; Tổ xung kích 10 thành viên.</li>
+              </ul>
+              <p>Phương án chung: Thông báo qua điện thoại/Zalo; tập trung tại điểm chỉ định; xuất phát; phân công nhiệm vụ theo tình hình thực tế; di dời dân và hỗ trợ khẩn cấp.</p>
+            </div>
+          </details>
+        </section>
+
+        <section class="card">
+          <h2><i class="fas fa-info-circle"></i> V. GHI CHÚ &amp; PHÊ DUYỆT</h2>
+          <p class="small">Đề nghị các thành viên căn cứ kịch bản để thực hiện. Trong quá trình thực hiện nếu có vướng mắc phản ánh kịp thời về Ban Chỉ huy PCTT, TKCN &amp; PTDS xã (qua phòng Kinh tế) để điều chỉnh cho phù hợp.</p>
+          <div style="margin-top:12px" class="small">
+            <strong>Phê duyệt:</strong><br>
+            KT. TRƯỞNG BAN — PHÓ TRƯỞNG BAN THƯỜNG TRỰC — PHÓ CHỦ TỊCH UBND XÃ<br>
+            <strong>Nguyễn Hải Đồng</strong>
+          </div>
+        </section>
+      </main>
+
+      <aside class="sidebar">
+        <div class="card">
+          <div style="display:flex;justify-content:space-between;align-items:center">
+            <div><strong>Thông tin nhanh</strong></div>
+            <div class="badge"><i class="fas fa-clipboard-check"></i> Kịch bản sẵn sàng</div>
+          </div>
+
+          <div style="margin-top:12px">
+            <div class="stat"><div class="icon-circle"><i class="fas fa-users"></i></div><div><div class="num">7</div><div class="small">Số thôn</div></div></div>
+            <div class="stat"><div class="icon-circle"><i class="fas fa-box"></i></div><div><div class="num">~</div><div class="small">Trang thiết bị sẵn có (xem bảng)</div></div></div>
+            <div class="stat"><div class="icon-circle"><i class="fas fa-phone-volume"></i></div><div><div class="num">4</div><div class="small">Tel liên lạc quan trọng</div></div></div>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3 style="margin:0 0 8px 0"><i class="fas fa-phone"></i> Liên hệ nhanh</h3>
+          <div class="contact"><i class="fas fa-phone"></i><div><strong>Châu Minh Nghĩa</strong><br>Trưởng Ban — 0986.100.060</div></div>
+          <div class="contact"><i class="fas fa-phone"></i><div><strong>Trịnh Minh Quý</strong><br>Phó Ban — 0981.167.663</div></div>
+          <div class="contact"><i class="fas fa-phone"></i><div><strong>Hồ Văn Quảng</strong><br>VPTT — 0374.445.598</div></div>
+          <div style="margin-top:8px" class="small">Tel dự phòng: 0357.422.546 • 0393.104.457 • 0354.693.073 • 0852.584.270</div>
+        </div>
+
+        <div class="card">
+          <h3 style="margin:0 0 8px 0"><i class="fas fa-tools"></i> Nhanh: Các phương tiện huy động</h3>
+          <div class="small">
+            <div class="contact"><i class="fas fa-ship"></i><div><strong>Xuồng (cầu Sông Tranh)</strong><br>4 chiếc — liên hệ: 0876.370.543</div></div>
+            <div class="contact"><i class="fas fa-truck"></i><div><strong>Xe tải / máy xúc</strong><br>Liên hệ: 0336.559.441 • 0916.144.363</div></div>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3 style="margin:0 0 8px 0"><i class="fas fa-file-download"></i> Gợi ý sử dụng</h3>
+          <div class="small">
+            - In 1 bản treo tại trụ sở UBND xã;<br>
+            - Chia link file HTML cho trưởng thôn và tổ xung kích; <br>
+            - Cập nhật số điện thoại ở sidebar khi có thay đổi.
+          </div>
+        </div>
+      </aside>
+    </div>
+
+    <footer style="margin-top:12px" class="small">
+      Nơi nhận: TT Đảng ủy; TT HĐND – UBND; UBMTTQVN xã; Thành viên BCH PCTT, TKCN &amp; PTDS; Đội xung kích; Các cơ quan liên quan; Thôn trưởng; Lưu VT.
+    </footer>
+  </div>
+</body>
+</html>
